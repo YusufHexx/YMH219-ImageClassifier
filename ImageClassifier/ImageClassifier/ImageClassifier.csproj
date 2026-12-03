@@ -8,4 +8,21 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="DataSet\Test\Kedi\" />
+    <Folder Include="DataSet\Test\Kopek\" />
+    <Folder Include="DataSet\Test\" />
+    <Folder Include="DataSet\Training\Kedi\" />
+    <Folder Include="DataSet\Training\Kopek\" />
+    <Folder Include="Models\" />
+    <Folder Include="MLModel\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ML" Version="6.0.0" />
+    <PackageReference Include="Microsoft.ML.ImageAnalytics" Version="6.0.0" />
+    <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
+  </ItemGroup>
+
 </Project>
