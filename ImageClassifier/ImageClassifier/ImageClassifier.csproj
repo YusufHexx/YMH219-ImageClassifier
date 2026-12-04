@@ -14,7 +14,6 @@
     <Folder Include="DataSet\Test\" />
     <Folder Include="DataSet\Training\Kedi\" />
     <Folder Include="DataSet\Training\Kopek\" />
-    <Folder Include="Models\" />
     <Folder Include="MLModel\" />
     <Folder Include="Services\" />
   </ItemGroup>
@@ -23,6 +22,7 @@
     <PackageReference Include="Microsoft.ML" Version="6.0.0" />
     <PackageReference Include="Microsoft.ML.ImageAnalytics" Version="6.0.0" />
     <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
+    <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.16.0" />
   </ItemGroup>
 
 </Project>
