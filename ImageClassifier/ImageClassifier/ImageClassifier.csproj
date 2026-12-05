@@ -15,7 +15,6 @@
     <Folder Include="DataSet\Training\Kedi\" />
     <Folder Include="DataSet\Training\Kopek\" />
     <Folder Include="MLModel\" />
-    <Folder Include="Services\" />
   </ItemGroup>
 
   <ItemGroup>
