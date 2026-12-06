@@ -1,0 +1,2 @@
+model_checkpoint_path: "custom_retrained_model_based_on_mobilenet_v2.meta"
+all_model_checkpoint_paths: "C:\Users\Yusuf\Desktop\ODEV7ImageClassifier\ImageClassifier\ImageClassifier\MLModel\Workspace\custom_retrained_model_based_on_mobilenet_v2.meta"
