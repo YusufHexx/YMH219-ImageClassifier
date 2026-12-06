@@ -120,13 +120,40 @@ namespace ImageClassifier
                 lblTahmin.Text = "Tahmin: " + sonuc.TahminEdilenEtiket;
 
                 lblGuven.Text = $"Güven Skoru: %{enYuksekSkor * 100:0.00}";
+                
+                pnlSonuc.BackColor = Color.FromArgb(243, 246, 252);
+                
+                TahminRenginiAyarla(sonuc.TahminEdilenEtiket);
 
                 lblDurum.Text = "Tahmin başarıyla tamamlandı.";
+
             }
             catch (Exception hata)
             {
                 MessageBox.Show(hata.Message, "Tahmin Hatası", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        private void TahminRenginiAyarla(string? tahmin)
+        {
+            Color arkaPlanRengi;
+
+            switch (tahmin?.ToLowerInvariant())
+            {
+                case "kedi":
+                    arkaPlanRengi = Color.LightGreen;
+                    break;
+
+                case "kopek":
+                    arkaPlanRengi = Color.LightBlue;
+                    break;
+
+                default:
+                    arkaPlanRengi = Color.LightGray;
+                    break;
+            }
+
+            pnlSonuc.BackColor = arkaPlanRengi;
         }
     }
 }
