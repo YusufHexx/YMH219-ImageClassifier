@@ -55,15 +55,15 @@ DataSet/
 ## Ekran Görüntüleri
 
 ### Ana Ekran
-![Ana Ekran](Screenshots/ana-ekran.png)
+![Ana Ekran](screenshots/ana-ekran.png)
 
 ### Modelin Eğitimi
-![Model Eğitimi](Screenshots/model-egit.png)
+![Model Eğitimi](screenshots/model-egit.png)
 
 
 ### Tahmin Sonucu
-![Tahmin Sonucu](Screenshots/tahmin-sonucu.png)
-![Tahmin Sonucu2](Screenshots/tahmin-sonucu2.png)
+![Tahmin Sonucu](screenshots/tahmin-sonucu.png)
+![Tahmin Sonucu2](screenshots/tahmin-sonucu2.png)
 
 ## Bilinen Sınırlamalar
 
